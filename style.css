@@ -1,0 +1,104 @@
+html{
+color: #7b5cff;
+scroll-behavior:smooth;
+}
+body{
+color: #7b5cff;
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#0f0f14;
+color:white;
+}
+
+header{
+color: #7b5cff;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#14141c;
+}
+
+nav a{
+color: #7b5cff;
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+color: #7b5cff;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h2{
+color: #7b5cff;
+text-align: center;
+color: #7b5cff;
+font-size:48px;
+}
+
+.hero button{
+color: #7b5cff;
+padding:12px 30px;
+font-size:16px;
+border:none;
+border-radius:6px;
+background:#7b5cff;
+color:white;
+cursor:pointer;
+}
+
+.features{
+color: #7b5cff;
+display:flex;
+justify-content:center;
+gap:30px;
+padding:60px;
+}
+
+.card{
+color: #7b5cff;
+background:#1c1c28;
+padding:30px;
+border-radius:10px;
+width:220px;
+text-align:center;
+}
+
+.about{
+color: #7b5cff;
+text-align:center;
+padding:60px 20px;
+}
+
+footer{
+color: #7b5cff;
+text-align:center;
+padding:20px;
+background:#14141c;
+}
+.typing{
+color: #7b5cff;
+font-family:cursive;
+font-size:60px;
+white-space:nowrap;
+overflow:hidden;
+border-right:3px solid white;
+width:0;
+animation:typing 3s steps(6,end) forwards, blink 1s infinite;
+}
+
+@keyframes typing{
+from{width:0}
+to{width:6ch}
+}
+
+@keyframes blink{
+50%{border-color:transparent}
+}
